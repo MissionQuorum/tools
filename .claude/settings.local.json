@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:explorer.celo.org)",
+      "WebFetch(domain:docs.etherscan.io)",
+      "WebFetch(domain:celo.blockscout.com)",
+      "Bash(python3:*)",
+      "Bash(git init:*)"
+    ]
+  }
+}
